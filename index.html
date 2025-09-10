@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog Project</title>
+    <link rel="stylesheet" href="style/mobile.css">
+    <link rel="stylesheet" href="style/desktop.css">
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- font style roboto and italianno -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Italianno&display=swap" rel="stylesheet">
+
+    <!-- font awesome link -->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <!-- header start here -->
+        <header id="blog-header">
+            <figure class="logo-figure">
+                <i class="fab fa-autoprefixer logo"></i>
+            </figure>
+            <i class="fas fa-bars fa-4x" id="menu-icon"></i>
+            <nav aria-label="Main Menu" id="menu" class="hidden">
+                <ul role="menubar">
+                    <li role = "none"><a href="#" class="nav-link" role="menuitem">Home</a></li>
+                    <li role = "none"><a href="#" class="nav-link" role="menuitem">About</a></li>
+                    <li role = "none"><a href="#" class="nav-link" role="menuitem">Archives</a></li>
+                    <li role = "none"><a href="#" class="nav-link" role="menuitem">Blog Post</a></li>
+                    <li role = "none"><a href="#" class="nav-link" role="menuitem">Contact</a></li>
+                </ul>
+
+            </nav>
+        </header>
+    <!-- header end here -->
+     <!-- main section start here -->
+        <main>
+            <!-- banner section start here -->
+            <section id="blog-banner-section" >
+                  <article>
+                    <h1 class="banner-heading">Web Development</h1>
+                    <p class="banner-description text-justify">
+                        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Mollitia numquam illo laboriosam delectus saepe officiis, dolores, aspernatur suscipit sapiente earum totam reiciendis quasi ullam. Itaque quis suscipit sapiente ad nam.
+                    </p>
+                  </article>
+                  <aside >
+                    <img src="images/laptop1.jpg" alt="cover photo" class="banner-img"/>
+                  </aside>
+            </section>
+            <!-- banner section end here -->
+
+            <!-- about section start here -->
+            <section id="blog-about">
+                <h2 class="section-heading text-white">About Me</h2>
+                <div class="card-container ">
+                    <div class="card">
+                        <h3 class="card-header section-center ">Education</h3>
+                        <p class="card-desc">
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae laudantium, perspiciatis repellendus dolores, quaerat ratione tempore beatae ipsum optio, voluptatibus deserunt eius. Dicta facere veritatis quam explicabo voluptate voluptatum accusamus!
+                        </p>
+                        <button type="submit" class="card-btn btn">READ MORE</button>
+                    </div>
+                    <div class="card">
+                        <h3 class="card-header section-center">SKILL</h3>
+                        <p class="card-desc">
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae laudantium, perspiciatis repellendus dolores, quaerat ratione tempore beatae ipsum optio, voluptatibus deserunt eius. Dicta facere veritatis quam explicabo voluptate voluptatum accusamus!
+                        </p>
+                        <button type="submit" class="card-btn btn">READ MORE</button>
+                    </div>
+                    <div class="card">
+                        <h3 class="card-header section-center">EXPERIENCE</h3>
+                        <p class="card-desc">
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae laudantium, perspiciatis repellendus dolores, quaerat ratione tempore beatae ipsum optio, voluptatibus deserunt eius. Dicta facere veritatis quam explicabo voluptate voluptatum accusamus!
+                        </p>
+                        <button type="submit" class="card-btn btn">READ MORE</button>
+                    </div>
+                </div>
+            </section>
+            <!-- banner section end here -->
+
+            <!-- archieve section start here -->
+            <section id="archieves" class="section-center">
+                 <h2 class="section-heading section-center">Archieves</h2>
+                 <!-- <h2 class="section-heading text-white">Archieves</h2> -->
+                  
+                  <div class="aerchieves-container">
+                    <ul class="archi-list">
+                        <li class="archieve-list"><img src="images/laptop2.jpg" alt="img1" class="archi-img"></li>
+                        <li><img src="images/k1.jpg" alt="img2" class="archi-img"></li>
+                        <li><img src="images/laptop3.jpg" alt="img3" class="archi-img"></li>
+                        <li><img src="images/k2.jpg" alt="img4" class="archi-img"></li>
+                        <li><img src="images/laptop4.jpg" alt="img4" class="archi-img"></li>
+                    </ul>
+                  </div>
+            </section>
+            <!-- archieve section end here -->
+            <!-- blog post section start here -->
+             <section id="blog-post" class="section-center">
+                 <h2 class="section-heading section-center">Blog Post</h2>
+                <div class="blog-post">
+                    <aside class="blog-post-aside">
+                        <img src="images/laptop1.jpg" alt="img1" class="blog-post-img">
+                    </aside>
+                    <article class="blog-post-content">
+                        <h1 class="bloh-heading">Blog1</h1>
+                        <h3 class="bloh-sub-heading">Sub-heading</h3>
+                        <p class="blog-desc">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Delectus, non veniam? Repudiandae minus ducimus impedit ipsam iste at minima mollitia nisi, corporis ab maxime voluptatibus amet consequatur, odio dolores sit.</p>
+                        <button type="submit" class="card-btn btn">READ MORE</button>
+                    </article>
+                </div>
+                <div class="blog-post">
+                    <aside class="blog-post-aside">
+                        <img src="images/laptop2.jpg" alt="img1" class="blog-post-img">
+                    </aside>
+                    <article class="blog-post-content">
+                        <h1 class="bloh-heading">Blog1</h1>
+                        <h3 class="bloh-sub-heading">Sub-heading</h3>
+                        <p class="blog-desc">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Delectus, non veniam? Repudiandae minus ducimus impedit ipsam iste at minima mollitia nisi, corporis ab maxime voluptatibus amet consequatur, odio dolores sit.</p>
+                        <button type="submit" class="card-btn btn">READ MORE</button>
+                    </article>
+                </div>
+                <div class="blog-post">
+                    <aside class="blog-post-aside">
+                        <img src="images/laptop3.jpg" alt="img1" class="blog-post-img">
+                    </aside>
+                    <article class="blog-post-content">
+                        <h1 class="bloh-heading">Blog1</h1>
+                        <h3 class="bloh-sub-heading">Sub-heading</h3>
+                        <p class="blog-desc">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Delectus, non veniam? Repudiandae minus ducimus impedit ipsam iste at minima mollitia nisi, corporis ab maxime voluptatibus amet consequatur, odio dolores sit.</p>
+                        <button type="submit" class="card-btn btn">READ MORE</button>
+                    </article>
+                </div>
+             </section>
+            <!-- blog post section end here -->
+
+        </main>
+     <!-- main section end here -->
+</body>
+</html>
