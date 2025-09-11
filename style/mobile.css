@@ -30,9 +30,14 @@ body{
   font-family: "Italianno", cursive;
 }
 .section-center{
-text-align: center;
+display: flex;
+flex-direction: column;
 align-items: center;
-justify-content: center;
+/* justify-content: space-evenly; */
+/* padding: 50px 10px; */
+
+
+
 }
 /* common code end */
 
@@ -85,7 +90,7 @@ nav ul li:hover{
   display: flex;
   justify-content: center;
   align-items: center;
-  min-height: 95vh;
+  min-height: auto;
 }
 #blog-banner-section article{
   flex-basis: 50%;
@@ -96,7 +101,7 @@ nav ul li:hover{
   font-size: 40px;
   padding: 10px;
   margin-bottom: 15px;
-  background-color: black;
+  background-color: gray;
   color: white;
 }
 .banner-description{
@@ -117,8 +122,8 @@ nav ul li:hover{
 
 /* blog about start */
 #blog-about{
-  padding: 10px;
-  min-height: 95vh;
+  padding: 30px;
+  min-height: auto;
   background-color: gray;
   justify-content: center;
 }
@@ -167,7 +172,7 @@ nav ul li:hover{
 
 /* archieve start here */
 #archieves{
-  height: 95vh;
+  height: auto;
   padding: 10px;
 }
 .archi-img{
@@ -199,31 +204,146 @@ ul li:hover{
 /* archieve end here */
 /* blog post start here */
 #blog-post{
-  padding: ;
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: space-evenly; 
+padding:30px 60px;
+
+}
+.blog-post{
+  display: flex;
+  margin: 15px;
+  box-shadow: 0 0 4px;
+  
+}
+#blog-post aside{
+  flex-basis: 35%;
+  margin: 10px;
+}
+#blog-post aside img{
+  width: 100%;
+  height: 300px;
+  border-radius: 5px;
+}
+#blog-post article{
+  flex-basis: 65%;
+  margin: 10px;
 }
 
+.blog-post-content{
+  padding: 10px;
+  float: left;
+}
 
-/* blog post start here */
+.blog-post-content .blog-heading{
+  margin-bottom: 15px;
+}
+.blog-post-content .blog-sub-heading{
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+.blog-post-content .blog-desc{
+  font-size: 18px;
+ 
+
+}
+.blog-post-content .card-btn{
+  margin: 10px 0;
+  padding: 10px 35px;
+  border-radius: 5px;
+  background-color:cornflowerblue;
+}
+.blog-post:hover{
+  transform: scale(1.1);
+}
+
+/* blog post end here */
+
+/* contact section start here */
+#contact{
+ 
+  background-color: gray;
+
+  padding-bottom: 100px;
+}
+.contact{
+  display: inline-block;
+  box-shadow: 0 0 5px;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+}
+.form-control{
+  margin: 10px;
+  border-radius: 5px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+}
+.form-control label{
+  font-size: 18px;
+  flex: 0.3;
+  color: white;
+}
+input, textarea{
+  flex: 0.7;
+  width: 400px;
+  padding: 15px 10px;
+  font-size: 16px;
+  border: none;
+  border-radius: 5px
+
+}
+.form-control textarea{
+  resize: none;
+  height: 120px;
+}
+.form-btn{
+  display: flex;
+  justify-content: flex-end;
+}
+.form-control .contact-btn{
+  padding: 10px 45px;
+  border-radius: 5px;
+  background-color:cornflowerblue;
+  width: 30%;
+}
+/* contact section end here */
+/* footer start here */
+  footer{
+    background-color: black;
+    padding: 10px;
+    min-height: 5vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .copyright-text{
+    color: white;
+    font-size: 16px;
+  }
+  .footer-icon{
+    font-size: 25px;
+  }
+/* footer end here */
 /* responsive start here */
 @media (max-width:992px) {
   #blog-banner-section{
     flex-direction: column;
-
   }
   article{
-    
-    /* text-align: center; */
     width: 50%;
     display: flex;
     flex-direction: column;
     padding-bottom: 40px;
     justify-content: center;
     align-items: center;
-  }
-    
+  }  
 }
-
 /* blog about end */
+
 @media (max-width:768px) {
   html{
     font-size: 10px;
@@ -247,15 +367,15 @@ ul li:hover{
    header{
     flex-direction: column;
    }
-   /* #menu-icon
+   #menu-icon
    {
     display: block;
     margin-top: 15px;
     cursor: pointer;
-   } */
-   /* .hidden{
+   }
+   .hidden{
     display: none;
-   } */
+   }
    nav ul{
     padding-left: 25px;
    }
@@ -263,6 +383,7 @@ ul li:hover{
     display: block;
     margin-right: 0;
     margin: 10px 0;
+    padding: 1px;
    }
    #blog-banner-section{
     height: auto;
@@ -272,7 +393,18 @@ ul li:hover{
    }
 
    .card-container{
-    /* display: flex; */
+    flex-direction: column;
+   }
+   input, textarea{
+  flex: 0.7;
+  width: 280px;
+  padding: 10px 5px;
+  font-size: 14px;
+  border: none;
+  border-radius: 5px
+
+}
+footer {
     flex-direction: column;
    }
 #archieves ul {
@@ -281,6 +413,15 @@ ul li:hover{
      
 }
 @media (max-width:400px) {
+  .blog-post{
+  display: flex;
+  flex-direction: column;
+  margin: 15px;
+  box-shadow: 0 0 4px;
+}
+  .blog-post:hover{
+  transform: scale(1.05);
+}
     
 }
 /* responsive end here */

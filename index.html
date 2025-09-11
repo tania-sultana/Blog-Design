@@ -24,8 +24,9 @@
                 <i class="fab fa-autoprefixer logo"></i>
             </figure>
             <i class="fas fa-bars fa-4x" id="menu-icon"></i>
+
             <nav aria-label="Main Menu" id="menu" class="hidden">
-                <ul role="menubar">
+                <ul role="menubar" aria-label="Main Menu">
                     <li role = "none"><a href="#" class="nav-link" role="menuitem">Home</a></li>
                     <li role = "none"><a href="#" class="nav-link" role="menuitem">About</a></li>
                     <li role = "none"><a href="#" class="nav-link" role="menuitem">Archives</a></li>
@@ -35,10 +36,10 @@
 
             </nav>
         </header>
-    <!-- header end here -->
-     <!-- main section start here -->
+<!-- header end here -->
+<!-- main section start here -->
         <main>
-            <!-- banner section start here -->
+<!-- banner section start here -->
             <section id="blog-banner-section" >
                   <article>
                     <h1 class="banner-heading">Web Development</h1>
@@ -50,9 +51,9 @@
                     <img src="images/laptop1.jpg" alt="cover photo" class="banner-img"/>
                   </aside>
             </section>
-            <!-- banner section end here -->
+<!-- banner section end here -->
 
-            <!-- about section start here -->
+<!-- about section start here -->
             <section id="blog-about">
                 <h2 class="section-heading text-white">About Me</h2>
                 <div class="card-container ">
@@ -79,12 +80,10 @@
                     </div>
                 </div>
             </section>
-            <!-- banner section end here -->
-
-            <!-- archieve section start here -->
+<!-- banner section end here -->
+<!-- archieve section start here -->
             <section id="archieves" class="section-center">
                  <h2 class="section-heading section-center">Archieves</h2>
-                 <!-- <h2 class="section-heading text-white">Archieves</h2> -->
                   
                   <div class="aerchieves-container">
                     <ul class="archi-list">
@@ -96,8 +95,8 @@
                     </ul>
                   </div>
             </section>
-            <!-- archieve section end here -->
-            <!-- blog post section start here -->
+<!-- archieve section end here -->
+<!-- blog post section start here -->
              <section id="blog-post" class="section-center">
                  <h2 class="section-heading section-center">Blog Post</h2>
                 <div class="blog-post">
@@ -105,8 +104,8 @@
                         <img src="images/laptop1.jpg" alt="img1" class="blog-post-img">
                     </aside>
                     <article class="blog-post-content">
-                        <h1 class="bloh-heading">Blog1</h1>
-                        <h3 class="bloh-sub-heading">Sub-heading</h3>
+                        <h1 class="blog-heading">Blog1</h1>
+                        <h3 class="blog-sub-heading">Sub-heading</h3>
                         <p class="blog-desc">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Delectus, non veniam? Repudiandae minus ducimus impedit ipsam iste at minima mollitia nisi, corporis ab maxime voluptatibus amet consequatur, odio dolores sit.</p>
                         <button type="submit" class="card-btn btn">READ MORE</button>
                     </article>
@@ -116,8 +115,8 @@
                         <img src="images/laptop2.jpg" alt="img1" class="blog-post-img">
                     </aside>
                     <article class="blog-post-content">
-                        <h1 class="bloh-heading">Blog1</h1>
-                        <h3 class="bloh-sub-heading">Sub-heading</h3>
+                        <h1 class="blog-heading">Blog1</h1>
+                        <h3 class="blog-sub-heading">Sub-heading</h3>
                         <p class="blog-desc">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Delectus, non veniam? Repudiandae minus ducimus impedit ipsam iste at minima mollitia nisi, corporis ab maxime voluptatibus amet consequatur, odio dolores sit.</p>
                         <button type="submit" class="card-btn btn">READ MORE</button>
                     </article>
@@ -127,16 +126,69 @@
                         <img src="images/laptop3.jpg" alt="img1" class="blog-post-img">
                     </aside>
                     <article class="blog-post-content">
-                        <h1 class="bloh-heading">Blog1</h1>
-                        <h3 class="bloh-sub-heading">Sub-heading</h3>
+                        <h1 class="blog-heading">Blog1</h1>
+                        <h3 class="blog-sub-heading">Sub-heading</h3>
                         <p class="blog-desc">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Delectus, non veniam? Repudiandae minus ducimus impedit ipsam iste at minima mollitia nisi, corporis ab maxime voluptatibus amet consequatur, odio dolores sit.</p>
                         <button type="submit" class="card-btn btn">READ MORE</button>
                     </article>
                 </div>
              </section>
-            <!-- blog post section end here -->
+<!-- blog post section end here -->
 
+<!-- contact section start here -->
+              <section id="contact" class="section-center">
+                <h2 class="section-heading section-center">Contact</h2>
+           
+                    <form class="contact">
+                      <div class="form-control">
+                          <label for="name">Name</label>
+                          <input type="text" name="name" >
+                      </div>
+
+                       <div class="form-control">
+                         <label for="password">Password</label>
+                          <input type="password" name="password" >
+                       </div>
+                        <div class="form-control">
+                            <label for="Message">Message</label>
+                            <textarea name="message" id=""></textarea>
+                        </div>
+                        <div class="form-control form-btn">
+                            <button type="submit" class="contact-btn">Submit</button>
+                        </div>                        
+                    </form>
+            </section>
+<!-- contact section end here -->
+ 
         </main>
-     <!-- main section end here -->
+<!-- main section end here -->
+<!-- footer section start here -->
+        <footer>
+            <p class="copyright-text">
+                Copyright &copy; by Tania Sultana. All rights reserved.
+            </p>
+             <nav aria-label="Footer Menu" >
+
+                <ul role="menubar" aria-label="Footer Menu">
+                    <li role = "none">    
+                        <a href="#" target="_blank" class="nav-link" role="menuitem">         
+                            <i class="fab fa-facebook footer-icon"></i>
+                        </a></li>
+
+                    <li role = "none">
+                        <a href="#" target="_blank" class="nav-link" role="menuitem">
+                            <i class="fab fa-twitter footer-icon"></i>
+                        </a></li>
+
+                    <li role = "none"><a href="#" target="_blank" class="nav-link" role="menuitem"><i class="fab fa-linkedin footer-icon"></i></a></li>
+                    <li role = "none"><a href="#" target="_blank" class="nav-link" role="menuitem"><i class="fab fa-instagram footer-icon"></i></a></li>
+                    <li role = "none"><a href="#" target="_blank" class="nav-link" role="menuitem"><i class="fab fa-github footer-icon"></i></a></li>
+                </ul>
+
+            </nav>
+        </footer>
+ <!-- footer section end here -->
+    <script src="index.js"></script>  
+     
 </body>
 </html>
